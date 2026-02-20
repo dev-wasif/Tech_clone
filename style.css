@@ -1,0 +1,850 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Inter", system-ui, sans-serif;
+        }
+
+        body {
+            overflow-x: hidden;
+            color: #333;
+        }
+
+        /* --- Navigation Bar --- */
+        .logitech-navbar {
+            background-color: #fff;
+            padding: 15px 0;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logitech-logo {
+            color: #000;
+            font-size: 28px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            text-decoration: none;
+        }
+
+        .logitech-nav-links .nav-link {
+            color: #000;
+            font-size: 15px;
+            font-weight: 500;
+            padding: 0 18px;
+            opacity: 0.8;
+            transition: all 0.2s ease;
+            position: relative;
+            text-decoration: none;
+        }
+
+        .logitech-nav-links .nav-link:hover {
+            opacity: 1;
+            color: #000;
+            transform: translateY(-1px);
+        }
+
+        .logitech-nav-links .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: #000;
+            left: 18px;
+            bottom: -5px;
+            transition: width 0.3s ease;
+        }
+
+        .logitech-nav-links .nav-link:hover::after {
+            width: calc(100% - 36px);
+        }
+
+        .logitech-search-box {
+            background-color: #f5f5f5;
+            border-radius: 10px;
+            padding: 8px 15px;
+            width: 240px;
+            display: flex;
+            height: 40px;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .logitech-search-box:hover {
+            background-color: #eee;
+        }
+
+        .logitech-search-box input {
+            border: none;
+            background: transparent;
+            outline: none;
+            width: 85%;
+            font-size: 14px;
+            color: #000;
+        }
+
+        .logitech-search-icon {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            color: #000;
+            opacity: 0.7;
+            transition: opacity 0.2s ease;
+        }
+
+        .logitech-search-icon:hover {
+            opacity: 1;
+        }
+
+        .logitech-icons {
+            margin-left: 30px;
+        }
+
+        .logitech-icon-link {
+            color: #000;
+            font-size: 18px;
+            margin-left: 20px;
+            opacity: 0.8;
+            transition: all 0.2s ease;
+            position: relative;
+            text-decoration: none;
+        }
+
+        .logitech-icon-link:hover {
+            opacity: 1;
+            transform: translateY(-2px);
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: #00ffaa;
+            color: #000;
+            font-size: 10px;
+            font-weight: 700;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero-section {
+            height: 680px;
+            background: linear-gradient(135deg, #f2f2f2 0%, #e8e8e8 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            display: flex;
+            align-items: center;
+            height: 100%;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* LEFT SIDE */
+        .hero-text-area {
+            width: 48%;
+        }
+
+        .product-name {
+            font-size: 14px;
+            color: #333;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .headline {
+            font-size: 68px;
+            font-weight: 800;
+            line-height: 1.05;
+            margin: 20px 0;
+            letter-spacing: -1.5px;
+            color: #000;
+        }
+
+        .sub-text {
+            font-size: 18px;
+            color: #555;
+            max-width: 90%;
+            line-height: 1.6;
+        }
+
+        /* BUTTONS */
+        .shop-button {
+            background: #00ffaa;
+            color: #000;
+            font-weight: 700;
+            padding: 15px 32px;
+            border-radius: 50px;
+            border: none;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(0, 255, 170, 0.3);
+        }
+
+        .shop-button:hover {
+            background: #00e69a;
+            color: #000;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 255, 170, 0.4);
+        }
+
+        .btn-outline-dark {
+            border-radius: 50px;
+            padding: 15px 32px;
+            border: 2px solid #000;
+            color: #000;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .btn-outline-dark:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+            background-color: #000;
+            color: #fff;
+        }
+
+        /* RIGHT SIDE */
+        .hero-media {
+            width: 52%;
+            display: flex;
+            justify-content: flex-end;
+            position: relative;
+        }
+
+        .hero-media img {
+            width: 100%;
+            max-height: 520px;
+            object-fit: contain;
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        /* --- BOGO Section --- */
+        .bogo-section {
+            background-color: #fff;
+            padding: 120px 0;
+            min-height: 700px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bogo-text-area {
+            z-index: 10;
+            position: relative;
+            background: #fff;
+            padding-right: 20px;
+        }
+
+        .tagline {
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 600;
+            color: #777;
+            margin-bottom: 15px;
+        }
+
+        .offer-headline {
+            font-size: 72px;
+            font-weight: 800;
+            line-height: 1.05;
+            letter-spacing: -2px;
+            margin-bottom: 20px;
+            color: #000;
+        }
+
+        .description {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 10px;
+            max-width: 90%;
+        }
+
+        .limited-time {
+            font-size: 14px;
+            color: #999;
+            margin-bottom: 30px;
+        }
+
+        .shop-now-button {
+            background-color: #00ffaa;
+            border-radius: 50px;
+            font-weight: 700;
+            padding: 15px 40px;
+            border: none;
+            text-decoration: none;
+            color: #000;
+            transition: all 0.3s ease;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(0, 255, 170, 0.3);
+        }
+
+        .shop-now-button:hover {
+            background-color: #00e69a;
+            color: #000;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 255, 170, 0.4);
+        }
+
+        .bogo-image-overlay {
+            position: absolute;
+            top: 50%;
+            right: 0;
+            transform: translateY(-50%);
+            width: 60%;
+            height: 100%;
+            background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 1) 15%, #f8f8f8 100%),
+                url('https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=1200&auto=format&fit=crop&q=60') center/cover no-repeat;
+            z-index: 1;
+            pointer-events: none;
+            border-radius: 20px 0 0 20px;
+            box-shadow: -20px 0 40px rgba(0, 0, 0, 0.05);
+        }
+
+        /* --- POPULAR CATEGORIES --- */
+        .categories-title {
+            font-size: 42px;
+            font-weight: 800;
+            margin-bottom: 50px;
+            letter-spacing: -1px;
+            color: #000;
+        }
+
+        .card-link {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            transition: all 0.3s ease;
+        }
+
+        .card-link:hover {
+            transform: translateY(-10px);
+        }
+
+        .popular-category-card {
+            border-radius: 20px;
+            overflow: hidden;
+            height: 320px;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s ease;
+            border: none;
+            background-color: #fff;
+        }
+
+        .popular-category-card:hover {
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        .popular-category-card .card-img-top-container {
+            height: 220px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 30px;
+            background: #f9f9f9;
+            transition: all 0.4s ease;
+        }
+
+        .popular-category-card:hover .card-img-top-container {
+            background: #f0f0f0;
+        }
+
+        .popular-category-card .card-img-top {
+            max-height: 100%;
+            width: auto;
+            object-fit: contain;
+            transition: all 0.4s ease;
+            filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.1));
+        }
+
+        .popular-category-card:hover .card-img-top {
+            transform: scale(1.05);
+        }
+
+        .popular-category-card .card-body {
+            padding: 25px 20px;
+            background: #fff;
+            text-align: center;
+        }
+
+        .popular-category-card .card-title-text {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #000;
+            margin: 0;
+        }
+
+        .view-all-link {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .view-all-link a {
+            color: #000;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .view-all-link a:hover {
+            color: #00ffaa;
+            gap: 12px;
+        }
+
+        /* --- MX Master 4 Promo Section --- */
+        .mx-master-promo {
+            background-color: #000;
+            padding: 100px 0;
+        }
+
+        .mx-promo-card {
+            background: linear-gradient(135deg, #1a1a1a 0%, #000 100%);
+            position: relative;
+            overflow: hidden;
+            border-radius: 30px;
+            padding: 60px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .mx-promo-text {
+            z-index: 2;
+            color: #fff;
+        }
+
+        .mx-promo-text h2 {
+            font-size: 52px;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+
+        .mx-promo-text p {
+            font-size: 18px;
+            opacity: 0.8;
+            margin-bottom: 30px;
+        }
+
+        .mx-promo-image {
+            background: url('https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=1200&auto=format&fit=crop&q=60') center/contain no-repeat;
+            height: 350px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* --- Sustainability --- */
+        .sustainability-section {
+            background: linear-gradient(135deg, #004d40 0%, #00332a 100%);
+            padding: 120px 0;
+            color: #fff;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .sustainability-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=1200&auto=format&fit=crop&q=60') center/cover no-repeat;
+            opacity: 0.05;
+            z-index: 0;
+        }
+
+        .sustainability-section>.container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .main-headline {
+            font-size: 64px;
+            font-weight: 800;
+            margin-bottom: 30px;
+            letter-spacing: -1.5px;
+            color: #fff;
+        }
+
+        .sustainability-card {
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            overflow: hidden;
+            height: 380px;
+            transition: all 0.4s ease;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .sustainability-card:hover {
+            transform: translateY(-10px);
+            background-color: rgba(255, 255, 255, 0.1);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .sustainability-card .card-image-bg {
+            height: 70%;
+            background-size: cover;
+            background-position: center;
+            transition: all 0.5s ease;
+        }
+
+        .sustainability-card:hover .card-image-bg {
+            transform: scale(1.05);
+        }
+
+        /* Updated backgrounds with  Unsplash images */
+        .sustainability-bg-1 {
+            background:url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=1200&auto=format&fit=crop&q=60') center/cover no-repeat;
+                background-position: contain;
+        }
+
+        .sustainability-bg-2 {
+            background: 
+                url('https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=1200&auto=format&fit=crop&q=60') center/cover no-repeat;
+        }
+
+        .sustainability-bg-3 {
+            background: 
+                url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w-1200&auto=format&fit=crop&q=60') center/cover no-repeat;
+        }
+
+        .sustainability-card .card-title {
+            margin-bottom: 0;
+            font-size: 1.5rem;
+            font-weight: 700;
+            padding: 25px;
+            color: #fff;
+        }
+
+        /* --- Logitech Perks --- */
+        .logitech-perks {
+            background-color: #f7f7f7;
+            border-top: 1px solid #e6e6e6;
+            border-bottom: 1px solid #e6e6e6;
+            padding: 100px 0;
+        }
+
+        .perk-item {
+            padding-left: 20px;
+            margin-bottom: 40px;
+            transition: all 0.3s ease;
+            color: #000;
+        }
+
+        .perk-item:hover {
+            transform: translateX(5px);
+        }
+
+        .perk-icon {
+            font-size: 24px;
+            color: #00ffaa;
+            margin-right: 15px;
+            position: relative;
+            top: -2px;
+            width: 40px;
+            height: 40px;
+            background: rgba(0, 255, 170, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .perk-icon-img {
+            height: 24px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .perk-item h5 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .perk-item p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* --- FOOTER --- */
+        .logitech-footer {
+            background-color: #fff;
+            color: #333;
+            padding: 80px 0 30px;
+            border-top: 1px solid #eee;
+        }
+
+        .footer-logo {
+            font-size: 32px;
+            font-weight: 800;
+            color: #000;
+            text-decoration: none;
+            letter-spacing: -1px;
+        }
+
+        .logitech-footer .text-secondary {
+            color: #555 !important;
+            text-decoration: none;
+            transition: color 0.3s ease;
+            display: block;
+            padding: 2px 0;
+        }
+
+        .logitech-footer a.text-secondary:hover {
+            color: #00ffaa !important;
+        }
+
+        .logitech-footer h6 {
+            color: #000;
+            font-weight: 700;
+            margin-bottom: 20px;
+            font-size: 16px;
+            text-transform: uppercase;
+        }
+
+        .email-form-group {
+            display: flex;
+            background-color: #f5f5f5;
+            border-radius: 25px;
+            overflow: hidden;
+            height: 50px;
+            border: 1px solid #ddd;
+            transition: all 0.3s ease;
+        }
+
+        .email-form-group:focus-within {
+            border-color: #00ffaa;
+            box-shadow: 0 0 0 2px rgba(0, 255, 170, 0.2);
+        }
+
+        .email-input {
+            border: none;
+            background: transparent;
+            padding: 0 20px;
+            flex-grow: 1;
+            outline: none;
+            color: #000;
+        }
+
+        .email-input::placeholder {
+            color: #777;
+        }
+
+        .signup-button {
+            background-color: #00ffaa;
+            border: none;
+            width: 50px;
+            cursor: pointer;
+            color: #000;
+            font-size: 18px;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .signup-button:hover {
+            background-color: #00e69a;
+        }
+
+        .footer-social a {
+            color: #000;
+            font-size: 18px;
+            margin-right: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .footer-social a:hover {
+            color: #00ffaa;
+            transform: translateY(-3px);
+        }
+
+        /* --- RESPONSIVE CSS --- */
+        @media (max-width: 1200px) {
+            .headline,
+            .offer-headline,
+            .main-headline {
+                font-size: 56px;
+            }
+
+            .bogo-image-overlay {
+                width: 50%;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .hero-content {
+                flex-direction: column;
+                text-align: center;
+                padding-top: 60px;
+            }
+
+            .hero-text-area,
+            .hero-media {
+                width: 100%;
+            }
+
+            .hero-text-area {
+                margin-bottom: 50px;
+            }
+
+            .hero-media img {
+                max-height: 360px;
+            }
+
+            .headline {
+                font-size: 48px;
+            }
+
+            
+
+            .mx-promo-text,
+            .mx-promo-image {
+                width: 100% !important;
+                text-align: center !important;
+            }
+
+            .mx-promo-image {
+                height: 250px;
+                margin-top: 30px;
+            }
+
+            /* Perks Responsiveness */
+            .logitech-perks .perk-item {
+                padding-left: 0;
+                text-align: center;
+            }
+
+            .logitech-perks .perk-item .d-flex {
+                justify-content: center;
+            }
+
+            /* Footer Responsiveness */
+            .logitech-footer .col-lg-3,
+            .logitech-footer .col-md-6 {
+                margin-bottom: 30px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .headline,
+            .offer-headline,
+            .main-headline {
+                font-size: 40px;
+            }
+
+            .categories-title {
+                font-size: 36px;
+            }
+
+            .hero-section {
+                height: auto;
+                padding: 80px 0;
+            }
+
+            .sustainability-card {
+                margin-bottom: 30px;
+                height: 320px;
+            }
+
+            .popular-category-card {
+                height: 280px;
+            }
+
+            .logitech-search-box {
+                width: 180px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .headline,
+            .offer-headline,
+            .main-headline {
+                font-size: 32px;
+            }
+
+            .categories-title {
+                font-size: 28px;
+            }
+
+            .shop-button,
+            .btn-outline-dark,
+            .shop-now-button {
+                padding: 12px 24px;
+                font-size: 14px;
+            }
+
+            .logitech-nav-links .nav-link {
+                padding: 0 10px;
+                font-size: 14px;
+            }
+
+            .logitech-icons {
+                margin-left: 15px;
+            }
+
+            .logitech-icon-link {
+                margin-left: 12px;
+                font-size: 16px;
+            }
+            
+            .footer-social {
+                text-align: center;
+            }
+            
+            .footer-social a {
+                margin: 0 10px;
+            }
+        }
+
+
+        .popular-section h2 {
+  font-size: 32px;
+}
+
+.category-card {
+  background: #f2f2f2;
+  border-radius: 20px;
+  padding: 20px;
+  transition: .3s;
+}
+
+.category-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 15px;
+}
+
+.category-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(0,0,0,.08);
+}
+
+.category-card h5 {
+  font-size: 20px;
+  font-weight: 600;
+}
